@@ -316,3 +316,13 @@
   year: 2026
   date: "13/10/2026"
   type: live set
+
+- title: "MKUltra"
+  artist: "zepsubstance"
+  id: 19
+  length: "3:11"
+  genres: "breakcore"
+  year: 2026
+  date: "22/12/2026"
+  type: single
+  soon: true
