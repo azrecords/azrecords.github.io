@@ -320,9 +320,12 @@
 - title: "MKUltra"
   artist: "zepsubstance"
   id: 19
+  youtube: "https://youtu.be/yFoeHtAIE7g"
+  bandcamp: "https://luminella.bandcamp.com/track/mkultra"
+  soundcloud: "https://soundcloud.com/luminellaaa/mkultra"
+  filemp3: "/music/19/MKU.mp3"
   length: "3:11"
   genres: "breakcore"
   year: 2026
   date: "22/12/2026"
   type: single
-  soon: true
