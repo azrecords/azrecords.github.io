@@ -17,7 +17,7 @@ body {
 <p align="center"><img id="azlogo" src="/assets/image/AZ2022.png" alt="AZ2022" width="200"/></p>
 
 <br>
-<p align="center"><font size="5"><a href="/music/19/page.html"><span class="message"> MKULTRA <br> COMING SOON </span></a></font></p>
+<p align="center"><font size="5"><a href="/music/19/page.html"><span class="message"> MKULTRA <br> OUT NOW </span></a></font></p>
 <br>
 <p align="center"><font size="6">
 <span id="posts">
